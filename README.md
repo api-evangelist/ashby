@@ -1,4 +1,4 @@
-# Ashby (ashby)
+# Ashby
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,391 +66,210 @@
 
 Ashby is an all-in-one talent strategy platform combining ATS, sourcing, scheduling, and analytics. The Ashby API exposes candidates, applications, jobs, openings, offers, interviews, hiring teams, surveys, custom fields, and webhooks for recruiting operations teams.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/ashby/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/ashby/refs/heads/main/apis.yml)
+**Areas:** Human Resources · Applicant Tracking · Recruiting · Analytics · Sourcing · Scheduling
+
+## Ashby on APIs.io
+
+Everything profiled for Ashby is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ashby/](https://apis.io/providers/ashby/)** — or go straight to one of the APIs or properties below.
+
+### APIs (54)
+
+- [Ashby API Key API](https://apis.io/apis/ashby/ashby-api-key-api/) — The API Key API from Ashby — 1 operation(s) for api key.
+- [Ashby Application API](https://apis.io/apis/ashby/ashby-application-api/) — The Application API from Ashby — 12 operation(s) for application.
+- [Ashby Application Feedback API](https://apis.io/apis/ashby/ashby-application-feedback-api/) — The Application Feedback API from Ashby — 2 operation(s) for application feedback.
+- [Ashby Application Form API](https://apis.io/apis/ashby/ashby-application-form-api/) — The Application Form API from Ashby — 1 operation(s) for application form.
+- [Ashby Application Hiring Team Role API](https://apis.io/apis/ashby/ashby-application-hiring-team-role-api/) — The Application Hiring Team Role API from Ashby — 1 operation(s) for application hiring team role.
+- [Ashby Approval API](https://apis.io/apis/ashby/ashby-approval-api/) — The Approval API from Ashby — 1 operation(s) for approval.
+- [Ashby Approval Definition API](https://apis.io/apis/ashby/ashby-approval-definition-api/) — The Approval Definition API from Ashby — 1 operation(s) for approval definition.
+- [Ashby Archive Reason API](https://apis.io/apis/ashby/ashby-archive-reason-api/) — The Archive Reason API from Ashby — 1 operation(s) for archive reason.
+- [Ashby Assessment API](https://apis.io/apis/ashby/ashby-assessment-api/) — The Assessment API from Ashby — 6 operation(s) for assessment.
+- [Ashby Brand API](https://apis.io/apis/ashby/ashby-brand-api/) — The Brand API from Ashby — 1 operation(s) for brand.
+- [Ashby Candidate API](https://apis.io/apis/ashby/ashby-candidate-api/) — The Candidate API from Ashby — 19 operation(s) for candidate.
+- [Ashby Candidate Tag API](https://apis.io/apis/ashby/ashby-candidate-tag-api/) — The Candidate Tag API from Ashby — 3 operation(s) for candidate tag.
+- [Ashby Close Reason API](https://apis.io/apis/ashby/ashby-close-reason-api/) — The Close Reason API from Ashby — 1 operation(s) for close reason.
+- [Ashby Communication Template API](https://apis.io/apis/ashby/ashby-communication-template-api/) — The Communication Template API from Ashby — 1 operation(s) for communication template.
+- [Ashby Custom Field API](https://apis.io/apis/ashby/ashby-custom-field-api/) — The Custom Field API from Ashby — 6 operation(s) for custom field.
+- [Ashby Department API](https://apis.io/apis/ashby/ashby-department-api/) — The Department API from Ashby — 2 operation(s) for department.
+- [Ashby Department & Team API](https://apis.io/apis/ashby/ashby-department-team-api/) — The Department & Team API from Ashby — 5 operation(s) for department & team.
+- [Ashby Feedback Form Definition API](https://apis.io/apis/ashby/ashby-feedback-form-definition-api/) — The Feedback Form Definition API from Ashby — 2 operation(s) for feedback form definition.
+- [Ashby File API](https://apis.io/apis/ashby/ashby-file-api/) — The File API from Ashby — 2 operation(s) for file.
+- [Ashby Hiring Team API](https://apis.io/apis/ashby/ashby-hiring-team-api/) — The Hiring Team API from Ashby — 2 operation(s) for hiring team.
+- [Ashby Hiring Team Role API](https://apis.io/apis/ashby/ashby-hiring-team-role-api/) — The Hiring Team Role API from Ashby — 1 operation(s) for hiring team role.
+- [Ashby Interview API](https://apis.io/apis/ashby/ashby-interview-api/) — The Interview API from Ashby — 2 operation(s) for interview.
+- [Ashby Interview Event API](https://apis.io/apis/ashby/ashby-interview-event-api/) — The Interview Event API from Ashby — 1 operation(s) for interview event.
+- [Ashby Interview Plan API](https://apis.io/apis/ashby/ashby-interview-plan-api/) — The Interview Plan API from Ashby — 1 operation(s) for interview plan.
+- [Ashby Interview Schedule API](https://apis.io/apis/ashby/ashby-interview-schedule-api/) — The Interview Schedule API from Ashby — 4 operation(s) for interview schedule.
+- [Ashby Interview Stage API](https://apis.io/apis/ashby/ashby-interview-stage-api/) — The Interview Stage API from Ashby — 2 operation(s) for interview stage.
+- [Ashby Interview Stage Group API](https://apis.io/apis/ashby/ashby-interview-stage-group-api/) — The Interview Stage Group API from Ashby — 1 operation(s) for interview stage group.
+- [Ashby Interviewer Pool API](https://apis.io/apis/ashby/ashby-interviewer-pool-api/) — The Interviewer Pool API from Ashby — 8 operation(s) for interviewer pool.
+- [Ashby Job API](https://apis.io/apis/ashby/ashby-job-api/) — The Job API from Ashby — 7 operation(s) for job.
+- [Ashby Job Board API](https://apis.io/apis/ashby/ashby-job-board-api/) — The Job Board API from Ashby — 1 operation(s) for job board.
+- [Ashby Job Interview Plan API](https://apis.io/apis/ashby/ashby-job-interview-plan-api/) — The Job Interview Plan API from Ashby — 1 operation(s) for job interview plan.
+- [Ashby Job Posting API](https://apis.io/apis/ashby/ashby-job-posting-api/) — The Job Posting API from Ashby — 3 operation(s) for job posting.
+- [Ashby Job Template API](https://apis.io/apis/ashby/ashby-job-template-api/) — The Job Template API from Ashby — 1 operation(s) for job template.
+- [Ashby Location API](https://apis.io/apis/ashby/ashby-location-api/) — The Location API from Ashby — 10 operation(s) for location.
+- [Ashby Notetaker Transcript API](https://apis.io/apis/ashby/ashby-notetaker-transcript-api/) — The Notetaker Transcript API from Ashby — 1 operation(s) for notetaker transcript.
+- [Ashby Offer API](https://apis.io/apis/ashby/ashby-offer-api/) — The Offer API from Ashby — 7 operation(s) for offer.
+- [Ashby Offer Process API](https://apis.io/apis/ashby/ashby-offer-process-api/) — The Offer Process API from Ashby — 1 operation(s) for offer process.
+- [Ashby Openings API](https://apis.io/apis/ashby/ashby-openings-api/) — The Openings API from Ashby — 11 operation(s) for openings.
+- [Ashby Project API](https://apis.io/apis/ashby/ashby-project-api/) — The Project API from Ashby — 3 operation(s) for project.
+- [Ashby Referral API](https://apis.io/apis/ashby/ashby-referral-api/) — The Referral API from Ashby — 1 operation(s) for referral.
+- [Ashby Referral Form API](https://apis.io/apis/ashby/ashby-referral-form-api/) — The Referral Form API from Ashby — 1 operation(s) for referral form.
+- [Ashby Report API](https://apis.io/apis/ashby/ashby-report-api/) — The Report API from Ashby — 2 operation(s) for report.
+- [Ashby Source API](https://apis.io/apis/ashby/ashby-source-api/) — The Source API from Ashby — 1 operation(s) for source.
+- [Ashby Source Tracking Links API](https://apis.io/apis/ashby/ashby-source-tracking-links-api/) — The Source Tracking Links API from Ashby — 1 operation(s) for source tracking links.
+- [Ashby Survey Form Definition API](https://apis.io/apis/ashby/ashby-survey-form-definition-api/) — The Survey Form Definition API from Ashby — 2 operation(s) for survey form definition.
+- [Ashby Survey Request API](https://apis.io/apis/ashby/ashby-survey-request-api/) — The Survey Request API from Ashby — 2 operation(s) for survey request.
+- [Ashby Survey Submission API](https://apis.io/apis/ashby/ashby-survey-submission-api/) — The Survey Submission API from Ashby — 2 operation(s) for survey submission.
+- [Ashby User API](https://apis.io/apis/ashby/ashby-user-api/) — The User API from Ashby — 8 operation(s) for user.
+- [Ashby Webhook API](https://apis.io/apis/ashby/ashby-webhook-api/) — The Webhook API from Ashby — 4 operation(s) for webhook.
+- [Ashby Workflow.info API](https://apis.io/apis/ashby/ashby-workflow-info-api/) — The Workflow.info API from Ashby — 1 operation(s) for workflow.info.
+- [Ashby Workflow.list API](https://apis.io/apis/ashby/ashby-workflow-list-api/) — The Workflow.list API from Ashby — 1 operation(s) for workflow.list.
+- [Ashby Workflow.start API](https://apis.io/apis/ashby/ashby-workflow-start-api/) — The Workflow.start API from Ashby — 1 operation(s) for workflow.start.
+- [Ashby Workflow.update API](https://apis.io/apis/ashby/ashby-workflow-update-api/) — The Workflow.update API from Ashby — 1 operation(s) for workflow.update.
+- [Ashby Webhook Payloads API](https://apis.io/apis/ashby/ashby-webhook-payloads-api/) — The Webhook Payloads API from Ashby — 0 operation(s) for webhook payloads.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### GraphQL (1)
+
+GraphQL schemas.
+
+- [Moved to /providers/ashby/](https://apis.io/graphqls/ashby/ashby-graphql/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Ashby Agentic Access](https://apis.io/agentic-access/ashby/ashby-agentic-access/)
+
+#### Collections (55)
+
+Postman and Open Collection request collections.
+
+- [Ashby API](https://apis.io/collections/ashby/open-ashby-api/)
+- [Ashby API Key API](https://apis.io/collections/ashby/open-ashby-api-key-api/)
+- [Ashby API Key Application API](https://apis.io/collections/ashby/open-ashby-application-api/)
+- [Ashby API Key Application Feedback API](https://apis.io/collections/ashby/open-ashby-application-feedback-api/)
+- [Ashby API Key Application Form API](https://apis.io/collections/ashby/open-ashby-application-form-api/)
+- [Ashby API Key Application Hiring Team Role API](https://apis.io/collections/ashby/open-ashby-application-hiring-team-role-api/)
+- [Ashby API Key Approval API](https://apis.io/collections/ashby/open-ashby-approval-api/)
+- [Ashby API Key Approval Definition API](https://apis.io/collections/ashby/open-ashby-approval-definition-api/)
+- [Ashby API Key Archive Reason API](https://apis.io/collections/ashby/open-ashby-archive-reason-api/)
+- [Ashby API Key Assessment API](https://apis.io/collections/ashby/open-ashby-assessment-api/)
+- [ashby-api-assessments-partner-implemented-endpoints](https://apis.io/collections/ashby/open-ashby-assessments-partner/)
+- [Ashby API Key Brand API](https://apis.io/collections/ashby/open-ashby-brand-api/)
+- [Ashby API Key Candidate API](https://apis.io/collections/ashby/open-ashby-candidate-api/)
+- [Ashby API Key Candidate Tag API](https://apis.io/collections/ashby/open-ashby-candidate-tag-api/)
+- [Ashby API Key Close Reason API](https://apis.io/collections/ashby/open-ashby-close-reason-api/)
+- [Ashby API Key Communication Template API](https://apis.io/collections/ashby/open-ashby-communication-template-api/)
+- [Ashby API Key Custom Field API](https://apis.io/collections/ashby/open-ashby-custom-field-api/)
+- [Ashby API Key Department API](https://apis.io/collections/ashby/open-ashby-department-api/)
+- [Ashby API Key Department & Team API](https://apis.io/collections/ashby/open-ashby-department-team-api/)
+- [Ashby API Key Feedback Form Definition API](https://apis.io/collections/ashby/open-ashby-feedback-form-definition-api/)
+- [Ashby API Key File API](https://apis.io/collections/ashby/open-ashby-file-api/)
+- [Ashby API Key Hiring Team API](https://apis.io/collections/ashby/open-ashby-hiring-team-api/)
+- [Ashby API Key Hiring Team Role API](https://apis.io/collections/ashby/open-ashby-hiring-team-role-api/)
+- [Ashby API Key Interview API](https://apis.io/collections/ashby/open-ashby-interview-api/)
+- [Ashby API Key Interview Event API](https://apis.io/collections/ashby/open-ashby-interview-event-api/)
+- …and 30 more published on APIs.io
 
-## Tags
+#### Security (4)
 
-- HR
-- ATS
-- Recruiting
-- Analytics
-- Sourcing
-- Scheduling
+Authentication, trust centre, and vulnerability disclosure.
 
-## Timestamps
+- [Ashby Authentication](https://apis.io/security/ashby/ashby-authentication/)
+- [Ashby Domain Security](https://apis.io/security/ashby/ashby-domain-security/)
+- [Ashby Trust Center](https://apis.io/security/ashby/ashby-trust-center/)
+- [Ashby Vulnerability Disclosure](https://apis.io/security/ashby/ashby-vulnerability-disclosure/)
 
-- **Created:** 2026-05-08
-- **Modified:** 2026-05-19
+#### Plans and pricing (2)
 
-## APIs
+Published plans, tiers and prices.
 
-### Ashby Candidates API
+- [Ashby Plans Pricing](https://apis.io/plans/ashby/ashby-plans-pricing/)
+- [Ashby Price Estimates](https://apis.io/plans/ashby/ashby-price-estimates/)
 
-Create candidates from external sources, retrieve candidate profiles, manage candidate-level identifiers, social handles, demographics, tags, and custom fields. Candidates exist independently of any single application.
+#### Rate limits (1)
 
-#### Tags
+Published request limits.
 
-- Candidates
-- People
+- [Ashby Rate Limits](https://apis.io/rate-limits/ashby/ashby-rate-limits/)
 
-#### Properties
+#### FinOps (1)
 
-- [Documentation](https://developers.ashbyhq.com/)
-- [API Reference](https://developers.ashbyhq.com/reference)
-- [OpenAPI](openapi/ashby-api-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ashby-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ashby-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+What the API costs to run, by operation.
 
-### Ashby Applications API
+- [Ashby Finops](https://apis.io/finops/ashby/ashby-finops/)
 
-Submit applications against jobs, advance applications through stages, reject, archive, withdraw, and reactivate applications across the hiring pipeline.
+## Where to find this API
 
-#### Tags
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- Applications
-- Pipeline
-
-#### Properties
-
-- [Documentation](https://developers.ashbyhq.com/)
-- [OpenAPI](openapi/ashby-api-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ashby-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ashby-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Ashby Jobs API
-
-Manage jobs (the recruiting concept) — title, department, employment type, status, and lifecycle — separate from openings (headcount slots).
-
-#### Tags
-
-- Jobs
-- Postings
-
-#### Properties
-
-- [Documentation](https://developers.ashbyhq.com/)
-- [OpenAPI](openapi/ashby-api-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ashby-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ashby-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Ashby Openings API
-
-Manage openings — the headcount slots associated with a job; multiple openings allow tracking parallel hires per requisition.
-
-#### Tags
-
-- Openings
-- Headcount
-
-#### Properties
-
-- [Documentation](https://developers.ashbyhq.com/)
-- [OpenAPI](openapi/ashby-api-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ashby-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ashby-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Ashby Job Postings API
-
-Manage public job postings (the candidate-facing job ads) and the careers-page configuration including title, location, description, and apply URL.
-
-#### Tags
-
-- Job Postings
-- Public
-
-#### Properties
-
-- [Documentation](https://developers.ashbyhq.com/)
-- [OpenAPI](openapi/ashby-api-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ashby-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ashby-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Ashby Offers API
-
-Generate offer drafts, route through approvals, and track offer versions, compensation, and acceptance status.
-
-#### Tags
-
-- Offers
-- Approvals
-
-#### Properties
-
-- [Documentation](https://developers.ashbyhq.com/)
-- [OpenAPI](openapi/ashby-api-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ashby-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ashby-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Ashby Interviews API
-
-Read interview definitions configured per job stage and the per- candidate interview events generated as candidates progress.
-
-#### Tags
-
-- Interviews
-- Stages
-
-#### Properties
-
-- [Documentation](https://developers.ashbyhq.com/)
-- [OpenAPI](openapi/ashby-api-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ashby-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ashby-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Ashby Interview Schedules API
-
-Create and manage interview schedules — the day-of itinerary linking candidates, interviewers, and time slots, including ad-hoc and template-driven schedules.
-
-#### Tags
-
-- Interview Schedules
-- Scheduling
-
-#### Properties
-
-- [Documentation](https://developers.ashbyhq.com/)
-- [OpenAPI](openapi/ashby-api-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ashby-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ashby-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Ashby Feedback API
-
-Read interview feedback and scorecards submitted by interviewers, including ratings, free-text responses, and recommendation values.
-
-#### Tags
-
-- Feedback
-- Scorecards
-
-#### Properties
-
-- [Documentation](https://developers.ashbyhq.com/)
-- [OpenAPI](openapi/ashby-api-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ashby-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ashby-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [OpenAPI](openapi/ashby-assessments-partner-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ashby-assessments-partner.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ashby-assessments-partner.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Ashby Feedback Form Definitions API
-
-Read the structured feedback form templates (questions, rating scales, recommendation values) configured for the tenant.
-
-#### Tags
-
-- Feedback Templates
-- Forms
-
-#### Properties
-
-- [Documentation](https://developers.ashbyhq.com/)
-- [OpenAPI](openapi/ashby-api-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ashby-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ashby-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [OpenAPI](openapi/ashby-assessments-partner-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ashby-assessments-partner.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ashby-assessments-partner.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Ashby Hiring Team API
-
-Read the hiring-team assignments per job — recruiter, hiring manager, sourcer, coordinator, and interviewer roles.
-
-#### Tags
-
-- Hiring Team
-- Roles
-
-#### Properties
-
-- [Documentation](https://developers.ashbyhq.com/)
-- [OpenAPI](openapi/ashby-api-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ashby-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ashby-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Ashby Archive Reasons API
-
-Read the configured archive reasons used when candidates are rejected, withdrawn, or hired.
-
-#### Tags
-
-- Archive Reasons
-- Disposition
-
-#### Properties
-
-- [Documentation](https://developers.ashbyhq.com/)
-- [OpenAPI](openapi/ashby-api-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ashby-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ashby-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Ashby Sources API
-
-Read the source taxonomy (job board, referral, sourced, agency) attached to candidate applications for sourcing analytics.
-
-#### Tags
-
-- Sources
-- Attribution
-
-#### Properties
-
-- [Documentation](https://developers.ashbyhq.com/)
-- [OpenAPI](openapi/ashby-api-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ashby-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ashby-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Ashby Surveys API
-
-Read survey responses (EEO, candidate experience) submitted alongside applications. PII-isolated for compliance reporting.
-
-#### Tags
-
-- Surveys
-- EEO
-
-#### Properties
-
-- [Documentation](https://developers.ashbyhq.com/)
-- [OpenAPI](openapi/ashby-api-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ashby-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ashby-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Ashby Locations API
-
-Read the location dictionary used to tag jobs, postings, and candidate location preferences.
-
-#### Tags
-
-- Locations
-- Offices
-
-#### Properties
-
-- [Documentation](https://developers.ashbyhq.com/)
-- [OpenAPI](openapi/ashby-api-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ashby-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ashby-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Ashby Departments API
-
-Read the department dictionary used to scope jobs, openings, and reporting.
-
-#### Tags
-
-- Departments
-- Org Structure
-
-#### Properties
-
-- [Documentation](https://developers.ashbyhq.com/)
-- [OpenAPI](openapi/ashby-api-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ashby-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ashby-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Ashby Custom Fields API
-
-Read custom field definitions and values across candidates, applications, openings, and other resources for tenant-specific metadata and reporting.
-
-#### Tags
-
-- Custom Fields
-- Metadata
-
-#### Properties
-
-- [Documentation](https://developers.ashbyhq.com/)
-- [OpenAPI](openapi/ashby-api-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ashby-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ashby-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Ashby Users API
-
-Read Ashby user accounts and their role assignments (Org Admin, Recruiter, Hiring Manager, Interviewer).
-
-#### Tags
-
-- Users
-- Permissions
-
-#### Properties
-
-- [Documentation](https://developers.ashbyhq.com/)
-- [OpenAPI](openapi/ashby-api-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ashby-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ashby-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Ashby Webhooks API
-
-Subscribe to Ashby events (candidateHired, applicationStageChange, offerCreated, interviewScheduleCreated, surveySubmitted) and receive authenticated webhook deliveries.
-
-#### Tags
-
-- Webhooks
-- Events
-
-#### Properties
-
-- [Documentation](https://developers.ashbyhq.com/docs/setting-up-webhooks)
-- [OpenAPI](openapi/ashby-api-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ashby-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ashby-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Ashby Partner Job Feed
-
-Dedicated partner job feed for distributing live postings to job boards and aggregators with consistent metadata.
-
-#### Tags
-
-- Job Feed
-- Partners
-
-#### Properties
-
-- [Documentation](https://developers.ashbyhq.com/docs/dedicated-partner-job-feeds)
-- [OpenAPI](openapi/ashby-api-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ashby-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ashby-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Ashby Careers Page API
-
-Public read-only API for retrieving published jobs and posting content for embedding in custom careers pages.
-
-#### Tags
-
-- Careers Page
-- Public
-
-#### Properties
-
-- [Documentation](https://developers.ashbyhq.com/docs/custom-careers-page)
-- [OpenAPI](openapi/ashby-api-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ashby-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ashby-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
-
-- [LinkedIn](https://www.linkedin.com/company/ashbyhq)
 - [Website](https://www.ashbyhq.com/)
 - [Documentation](https://developers.ashbyhq.com/)
-- [API Reference](https://developers.ashbyhq.com/reference)
+- [API reference](https://developers.ashbyhq.com/reference)
 - [Pricing](https://www.ashbyhq.com/pricing)
-- [Login](https://app.ashbyhq.com/login)
-- [Status Page](https://status.ashbyhq.com/)
-- [Blog](https://www.ashbyhq.com/blog)
 - [Support](https://www.ashbyhq.com/support)
-- [GitHub Organization](https://github.com/ashbyhq)
-- [Privacy Policy](https://www.ashbyhq.com/privacy)
-- [Terms of Service](https://www.ashbyhq.com/terms)
-- [Authentication](https://developers.ashbyhq.com/docs/authentication)
-- [Webhooks](https://developers.ashbyhq.com/docs/setting-up-webhooks)
-- [Plans](plans/ashby-plans-pricing.yml)
-- [Rate Limits](rate-limits/ashby-rate-limits.yml)
-- [Fin Ops](finops/ashby-finops.yml)
-- [Features](undefined)
-- [Integrations](https://www.ashbyhq.com/integrations)
-- [L L Ms Txt](https://developers.ashbyhq.com/llms.txt)
+- [Blog](https://www.ashbyhq.com/blog)
+- [Terms of service](https://www.ashbyhq.com/terms)
+- [Privacy policy](https://www.ashbyhq.com/privacy)
+- [GitHub](https://github.com/ashbyhq)
+- [Status](https://status.ashbyhq.com/)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 45.8** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 55.4 |
+| Contract quality | 49.8 |
+| Contract governance | 0.0 |
+| Operational transparency | 53.9 |
+| Developer ergonomics | 21.4 |
+| Access clarity | 77.6 |
+
+**Agent readiness 31.9** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | unknown |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 30.4** — Employment & Payroll
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ashby/](https://apis.io/providers/ashby/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Ashby: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/ashby/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
