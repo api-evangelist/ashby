@@ -133,11 +133,11 @@ Everything profiled for Ashby is published on APIs.io rather than in this reposi
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
+#### AsyncAPI (1)
 
-GraphQL schemas.
+Event-driven and webhook contracts.
 
-- [Moved to /providers/ashby/](https://apis.io/graphqls/ashby/ashby-graphql/)
+- [Ashby Webhooks](https://apis.io/asyncapis/ashby/ashby-webhooks/)
 
 #### Agentic access (1)
 
@@ -176,6 +176,43 @@ Postman and Open Collection request collections.
 - [Ashby API Key Interview Event API](https://apis.io/collections/ashby/open-ashby-interview-event-api/)
 - …and 30 more published on APIs.io
 
+#### Overlays (53)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Ashby Api Key Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-api-key-api-phrasing-overlay/)
+- [Ashby Application Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-application-api-phrasing-overlay/)
+- [Ashby Application Feedback Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-application-feedback-api-phrasing-overlay/)
+- [Ashby Application Form Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-application-form-api-phrasing-overlay/)
+- [Ashby Application Hiring Team Role Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-application-hiring-team-role-api-phrasing-overlay/)
+- [Ashby Approval Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-approval-api-phrasing-overlay/)
+- [Ashby Approval Definition Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-approval-definition-api-phrasing-overlay/)
+- [Ashby Archive Reason Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-archive-reason-api-phrasing-overlay/)
+- [Ashby Assessment Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-assessment-api-phrasing-overlay/)
+- [Ashby Brand Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-brand-api-phrasing-overlay/)
+- [Ashby Candidate Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-candidate-api-phrasing-overlay/)
+- [Ashby Candidate Tag Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-candidate-tag-api-phrasing-overlay/)
+- [Ashby Close Reason Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-close-reason-api-phrasing-overlay/)
+- [Ashby Communication Template Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-communication-template-api-phrasing-overlay/)
+- [Ashby Custom Field Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-custom-field-api-phrasing-overlay/)
+- [Ashby Department Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-department-api-phrasing-overlay/)
+- [Ashby Department Team Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-department-team-api-phrasing-overlay/)
+- [Ashby Feedback Form Definition Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-feedback-form-definition-api-phrasing-overlay/)
+- [Ashby File Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-file-api-phrasing-overlay/)
+- [Ashby Hiring Team Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-hiring-team-api-phrasing-overlay/)
+- [Ashby Hiring Team Role Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-hiring-team-role-api-phrasing-overlay/)
+- [Ashby Interview Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-interview-api-phrasing-overlay/)
+- [Ashby Interview Event Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-interview-event-api-phrasing-overlay/)
+- [Ashby Interview Plan Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-interview-plan-api-phrasing-overlay/)
+- [Ashby Interview Schedule Api Phrasing Overlay](https://apis.io/overlays/ashby/ashby-interview-schedule-api-phrasing-overlay/)
+- …and 28 more published on APIs.io
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Ashby API Rules](https://apis.io/rules/ashby/ashby-rules/)
+
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -210,10 +247,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.ashbyhq.com/)
 - [Documentation](https://developers.ashbyhq.com/)
+- [Getting started](https://docs.ashbyhq.com/initial-setup-and-migrations)
 - [API reference](https://developers.ashbyhq.com/reference)
 - [Pricing](https://www.ashbyhq.com/pricing)
 - [Support](https://www.ashbyhq.com/support)
 - [Blog](https://www.ashbyhq.com/blog)
+- [Security](https://www.ashbyhq.com/resources/security)
+- [Compliance](https://trust.ashbyhq.com/)
 - [Terms of service](https://www.ashbyhq.com/terms)
 - [Privacy policy](https://www.ashbyhq.com/privacy)
 - [GitHub](https://github.com/ashbyhq)
