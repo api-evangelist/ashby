@@ -261,18 +261,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 45.8** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 52.6** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 55.4 |
-| Contract quality | 49.8 |
-| Contract governance | 0.0 |
-| Operational transparency | 53.9 |
-| Developer ergonomics | 21.4 |
-| Access clarity | 77.6 |
+| Contract quality | 50.8 |
+| Contract governance | 13.6 |
+| Operational transparency | 54.8 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 87.2 |
 
-**Agent readiness 31.9** — agent-ready
+**Agent readiness 26.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -283,9 +283,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -297,6 +297,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 30.4** — Employment & Payroll
 
